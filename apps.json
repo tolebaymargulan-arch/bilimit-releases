@@ -1,0 +1,32 @@
+{
+  "name": "BilimIT",
+  "identifier": "com.bilimit.source",
+  "subtitle": "BilimIT қолданбасының ресми көзі",
+  "description": "BilimIT қолданбасын осы көз арқылы орнатыңыз және жаңартыңыз.",
+  "iconURL": "https://raw.githubusercontent.com/tolebaymargulan-arch/bilimit-releases/main/icon-1024.png",
+  "website": "https://github.com/tolebaymargulan-arch/bilimit-releases",
+  "tintColor": "#2D6BFF",
+  "apps": [
+    {
+      "name": "BilimIT",
+      "bundleIdentifier": "com.bilimit.app",
+      "developerName": "BilimIT",
+      "subtitle": "Чат, қоңырау, топтар",
+      "localizedDescription": "BilimIT: хабар алмасу, қоңыраулар және топтар.",
+      "iconURL": "https://raw.githubusercontent.com/tolebaymargulan-arch/bilimit-releases/main/icon-1024.png",
+      "tintColor": "#2D6BFF",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.0.12",
+          "date": "2026-12-06",
+          "localizedDescription": "Алғашқы нұсқа.",
+          "downloadURL": "https://github.com/tolebaymargulan-arch/bilimit-releases/releases/download/v1.0.12/BilimIT.ipa",
+          "size": 7456000,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
